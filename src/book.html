@@ -27,9 +27,13 @@
 <link rel="stylesheet" href="/assets/style.css">
 <style>
   .book-hero { padding: 28px 0 20px; }
-  .book-hero .content { max-width: 880px; margin: 0 auto; }
+  .book-hero .content { max-width: 1100px; margin: 0 auto; }
   .book-hero .eyebrow { font-size: 1rem; }
-  .book-hero h1 { max-width: 15em; }
+  .book-hero h1 { max-width: none; white-space: nowrap; }
+
+  @media (max-width: 900px) {
+    .book-hero h1 { white-space: normal; }
+  }
   .book-hero h1 .hl { color: var(--deep-blue); text-shadow: 0 0 18px rgba(108,140,238,0.4); }
 
   .book-cover-wrap {
