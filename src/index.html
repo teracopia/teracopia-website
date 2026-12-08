@@ -45,7 +45,7 @@
   #signup-form { scroll-margin-top: 22vh; }
 
   .hero-skip-cta {
-    margin-top: 14px;
+    margin-top: 4px;
     font-family: 'Manrope', sans-serif;
     font-size: 0.9rem;
     color: var(--ink-soft);
@@ -101,6 +101,7 @@
 
   .hero-sub {
     margin-top: 6px;
+    margin-bottom: 0;
     margin-left: auto;
     margin-right: auto;
     padding-left: 20px;
@@ -149,16 +150,7 @@
     .hero { padding-top: 12px; padding-bottom: 24px; }
     .hero-video-wrap { margin-bottom: 8px; }
     .hero-sub { margin-top: 8px; font-size: 1.1rem; line-height: 1.55; }
-    .capture { margin-top: 10px; }
-  }
-
-  /* Shorter viewports (common laptop window heights, e.g. 1280x800) can
-     still push the "Get the Book" line below the fold even with the
-     tighter spacing above, since the video is the biggest single chunk
-     of height. Shrink the video itself a bit further there rather than
-     compressing the text any more. */
-  @media (min-width: 721px) and (max-height: 820px) {
-    .hero-video-wrap { max-width: 380px; }
+    .capture { margin-top: 8px; }
   }
 
   /* BRAND DIVIDER (currently unused, kept for reuse)
@@ -272,7 +264,7 @@
     </script>
 
     <h1>Wake Up Inside Your <span class="hl">Dreams</span>.</h1>
-    <p class="hero-sub">I built a simple practice from<br class="mobile-break"> thousands of my own lucid dreams.<br>This free Quick Start is the first step,<br class="mobile-break"> with proven methods you can start using.</p>
+    <p class="hero-sub">This free Quick Start is the first step,<br class="mobile-break"> with proven methods you can start using tonight.</p>
 
     <form id="signup-form" action="/signup" class="capture" method="post">
       <ul class="capture-errors" data-element="errors" data-group="alert"></ul>
@@ -291,7 +283,7 @@
     <span class="eyebrow-alt">WHAT IS LUCID DREAMING?</span>
     <div class="excerpt-quote">
       <p>You spend a third of your life asleep and remember almost none of it.</p>
-      <p>Lucid dreaming changes that. It's becoming aware you're dreaming while it's still happening.<br>Suddenly you're in the driver's seat of your dreamworld, free to notice, question, and direct what's next.</p>
+      <p>Lucid dreaming changes that. It's becoming aware you're dreaming while it's still happening.<br>Suddenly you're in the driver's seat of your dreamworld, free to notice, question, and direct what&rsquo;s&nbsp;next.</p>
     </div>
   </div>
 </section>
