@@ -58,6 +58,24 @@
     text-align: center; margin-top: 16px; font-size: 0.82rem; color: var(--ink-soft);
   }
 
+  /* Puts a Buy Now button right beside the price, above the bullet list,
+     so it's visible without scrolling even on shorter screens, instead
+     of only appearing after the full feature list and fine print. */
+  .offer-price-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 18px 0 6px;
+  }
+  .offer-price-row .offer-price { margin: 0; }
+  .offer-buy-btn-top { padding: 12px 28px; white-space: nowrap; }
+
+  @media (max-width: 480px) {
+    .offer-price-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .offer-buy-btn-top { width: 100%; text-align: center; }
+  }
+
   .toc-modal {
     display: none; position: fixed; inset: 0; z-index: 200;
     align-items: center; justify-content: center;
@@ -164,7 +182,10 @@
     </div>
     <div>
       <span class="eyebrow" style="font-size: 1rem;">GET INSTANT ACCESS</span>
-      <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
+      <div class="offer-price-row">
+        <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
+        <a class="btn btn-primary offer-buy-btn-top" href="https://buy.stripe.com/7sY4gA4yogKG47la2ndUY01">Buy Now</a>
+      </div>
       <ul class="offer-list">
         <li><svg class="check-icon" viewBox="0 0 48 48" fill="none" stroke="#6C8CEE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 25l6 6 13-15"/></svg>Every <a href="/blog/mild-vs-wbtb.html">induction technique</a>, not just the one in the free Quick Start</li>
         <li><svg class="check-icon" viewBox="0 0 48 48" fill="none" stroke="#6C8CEE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 25l6 6 13-15"/></svg>The <a href="/blog/rem-sleep-and-dream-timing.html">sleep science</a> behind why it works, explained simply</li>
