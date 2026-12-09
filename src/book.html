@@ -92,8 +92,9 @@
   }
   .review-card {
     background: var(--panel-navy);
-    border: 1px solid var(--line);
+    border: 2px solid var(--deep-blue);
     border-radius: 8px;
+    box-shadow: 0 0 24px rgba(108,140,238,0.3);
     padding: 28px 24px;
     display: flex;
     flex-direction: column;
@@ -104,8 +105,27 @@
     color: var(--ink-soft);
     font-size: 0.98rem;
     line-height: 1.6;
-    flex: 1;
   }
+  .review-quote.clamped {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .review-toggle {
+    align-self: flex-start;
+    margin-top: 10px;
+    padding: 0;
+    background: none;
+    border: none;
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    color: var(--deep-blue);
+    cursor: pointer;
+  }
+  .review-toggle:hover { text-decoration: underline; }
   .review-author {
     margin: 16px 0 0;
     font-family: 'Manrope', sans-serif;
@@ -209,23 +229,28 @@
   <span class="eyebrow-alt">WHAT READERS ARE SAYING</span>
   <div class="review-grid">
     <div class="review-card">
-      <p class="review-quote">"This book will teach you the most efficient ways to lucid dream. That's why I love it, it doesn't have any filler words, each paragraph is valuable."</p>
+      <p class="review-quote clamped">"This book will teach you the most efficient ways to lucid dream. That's why I love it, it doesn't have any filler words, each paragraph is valuable."</p>
+      <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— James W.</p>
     </div>
     <div class="review-card">
-      <p class="review-quote">"Quinton's Simple Guide to Lucid Dreaming is a clear, no hype guide that's well organized, covering daily habits to get started before walking through different methods to achieve lucidity. It's upfront about the process taking a few months of practice to start seeing results."</p>
+      <p class="review-quote clamped">"Quinton's Simple Guide to Lucid Dreaming is a clear, no hype guide that's well organized, covering daily habits to get started before walking through different methods to achieve lucidity. It's upfront about the process taking a few months of practice to start seeing results."</p>
+      <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Alex B.</p>
     </div>
     <div class="review-card">
-      <p class="review-quote">"It explains things very well, it's great for students, and it has a lot of good information. It also motivates people to spark momentum and have these life changing experiences. I felt the energy!"</p>
+      <p class="review-quote clamped">"It explains things very well, it's great for students, and it has a lot of good information. It also motivates people to spark momentum and have these life changing experiences. I felt the energy!"</p>
+      <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Jaime L.</p>
     </div>
     <div class="review-card">
-      <p class="review-quote">"Quinton draws on his own experiences to guide you through simple practices that lay the groundwork for lucid dreaming. It's well-written, and that firsthand perspective makes the instructions feel grounded. Overall, a good read for anyone who wants to learn how to lucid dream."</p>
+      <p class="review-quote clamped">"Quinton draws on his own experiences to guide you through simple practices that lay the groundwork for lucid dreaming. It's well-written, and that firsthand perspective makes the instructions feel grounded. Overall, a good read for anyone who wants to learn how to lucid dream."</p>
+      <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Link D.</p>
     </div>
     <div class="review-card">
-      <p class="review-quote">"The steps it takes to begin lucid dreaming have become small parts of my everyday routine, and I now feel like I'm growing as an individual during hours of my life previously untapped."</p>
+      <p class="review-quote clamped">"The steps it takes to begin lucid dreaming have become small parts of my everyday routine, and I now feel like I'm growing as an individual during hours of my life previously untapped."</p>
+      <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Emily R.</p>
     </div>
   </div>
@@ -263,6 +288,25 @@
     });
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeModal();
+    });
+  })();
+
+  (function () {
+    var toggles = document.querySelectorAll('.review-toggle');
+    toggles.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var quote = btn.previousElementSibling;
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        if (expanded) {
+          quote.classList.add('clamped');
+          btn.textContent = 'Read more';
+          btn.setAttribute('aria-expanded', 'false');
+        } else {
+          quote.classList.remove('clamped');
+          btn.textContent = 'Show less';
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
     });
   })();
 </script>
