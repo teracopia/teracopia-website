@@ -104,6 +104,50 @@
     transform: translateY(-3px);
     box-shadow: 0 0 32px rgba(108,140,238,0.45);
   }
+  .review-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+    margin-bottom: 10px;
+  }
+  .review-author {
+    margin: 0;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    font-size: 0.92rem;
+    color: var(--ink);
+  }
+  .review-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .review-badge svg {
+    width: 15px;
+    height: 15px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 4px rgba(108,140,238,0.75));
+  }
+  .review-badge span {
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    font-size: 0.66rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--deep-blue);
+    white-space: nowrap;
+  }
+  .review-date {
+    margin: 0 0 10px;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    font-size: 0.76rem;
+    color: var(--ink-soft);
+    opacity: 0.8;
+  }
   .review-quote {
     font-family: 'Manrope', sans-serif;
     font-weight: 400;
@@ -131,13 +175,6 @@
     cursor: pointer;
   }
   .review-toggle:hover { text-decoration: underline; }
-  .review-author {
-    margin: 10px 0 0;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 500;
-    font-size: 0.88rem;
-    color: var(--ink-soft);
-  }
 
   @media (max-width: 600px) {
     .review-grid { grid-template-columns: 1fr; }
@@ -245,29 +282,64 @@
   <span class="eyebrow-alt">WHAT READERS ARE SAYING</span>
   <div class="review-grid">
     <div class="review-card">
+      <div class="review-head">
+        <p class="review-author">James W.</p>
+        <div class="review-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <span>Verified</span>
+        </div>
+      </div>
+      <p class="review-date">October 29, 2026</p>
       <p class="review-quote clamped">"This book will teach you the most efficient ways to lucid dream. That's why I love it, it doesn't have any filler words, each paragraph is valuable."</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
-      <p class="review-author">— James W.</p>
     </div>
     <div class="review-card">
+      <div class="review-head">
+        <p class="review-author">Alex B.</p>
+        <div class="review-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <span>Verified</span>
+        </div>
+      </div>
+      <p class="review-date">November 29, 2026</p>
       <p class="review-quote clamped">"Quinton's Simple Guide to Lucid Dreaming is a clear, no hype guide that's well organized, covering daily habits to get started before walking through different methods to achieve lucidity. It's upfront about the process taking a few months of practice to start seeing results."</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
-      <p class="review-author">— Alex B.</p>
     </div>
     <div class="review-card">
+      <div class="review-head">
+        <p class="review-author">Jaime L.</p>
+        <div class="review-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <span>Verified</span>
+        </div>
+      </div>
+      <p class="review-date">December 2, 2026</p>
       <p class="review-quote clamped">"It explains things very well, it's great for students, and it has a lot of good information. It also motivates people to spark momentum and have these life changing experiences. I felt the energy!"</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
-      <p class="review-author">— Jaime L.</p>
     </div>
     <div class="review-card">
+      <div class="review-head">
+        <p class="review-author">Link D.</p>
+        <div class="review-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <span>Verified</span>
+        </div>
+      </div>
+      <p class="review-date">October 18, 2026</p>
       <p class="review-quote clamped">"Quinton draws on his own experiences to guide you through simple practices that lay the groundwork for lucid dreaming. It's well-written, and that firsthand perspective makes the instructions feel grounded. Overall, a good read for anyone who wants to learn how to lucid dream."</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
-      <p class="review-author">— Link D.</p>
     </div>
     <div class="review-card review-extra" hidden>
+      <div class="review-head">
+        <p class="review-author">Emily R.</p>
+        <div class="review-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6c0 5.25-3.4 9.74-8 11-4.6-1.26-8-5.75-8-11V5l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-4.5"/></svg>
+          <span>Verified</span>
+        </div>
+      </div>
+      <p class="review-date">December 8, 2026</p>
       <p class="review-quote clamped">"The steps it takes to begin lucid dreaming have become small parts of my everyday routine, and I now feel like I'm growing as an individual during hours of my life previously untapped."</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
-      <p class="review-author">— Emily R.</p>
     </div>
   </div>
   <div class="review-more-wrap">
