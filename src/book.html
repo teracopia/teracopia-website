@@ -81,7 +81,10 @@
   }
 
   .reviews-section { padding: 8px 0 40px; }
-  .reviews-section .eyebrow-alt { display: block; text-align: center; margin-bottom: 28px; }
+  .reviews-section .eyebrow-alt {
+    font-family: 'Jost', sans-serif; font-weight: 700; font-size: 1.55rem; letter-spacing: 0.16em;
+    color: var(--deep-blue); display: block; text-align: center; margin-bottom: 28px;
+  }
   .review-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -96,17 +99,19 @@
     flex-direction: column;
   }
   .review-quote {
-    color: var(--ink);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    color: var(--ink-soft);
     font-size: 0.98rem;
     line-height: 1.6;
     flex: 1;
   }
   .review-author {
     margin: 16px 0 0;
-    font-family: 'Jost', sans-serif;
-    font-weight: 600;
-    font-size: 0.85rem;
-    color: var(--deep-blue);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
   }
 
   @media (max-width: 900px) {
