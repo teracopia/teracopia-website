@@ -67,16 +67,19 @@
      of only appearing after the full feature list and fine print. */
   .offer-price-row {
     display: flex;
-    align-items: baseline;
+    align-items: center;
     flex-wrap: wrap;
     gap: 36px;
     margin: 18px 0 6px;
   }
   .offer-price-row .offer-price { margin: 0; white-space: nowrap; }
+  .offer-buy-col { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; }
+  .offer-buy-col .secure-checkout { margin: 0; }
   .offer-buy-btn-top { padding: 12px 28px; text-align: center; flex: 1 1 auto; }
 
   @media (max-width: 480px) {
     .offer-price-row { flex-direction: column; align-items: flex-start; gap: 12px; }
+    .offer-buy-col { width: 100%; }
     .offer-buy-btn-top { width: 100%; text-align: center; }
   }
 
@@ -203,7 +206,7 @@
   .review-more-wrap { text-align: center; margin-top: 28px; }
   .review-more-wrap .btn {
     background: var(--surface);
-    color: var(--ink-soft);
+    color: var(--white);
     border: 2px solid var(--deep-blue);
     box-shadow: 0 0 24px rgba(108,140,238,0.3);
   }
@@ -281,14 +284,16 @@
       <p class="bc-peek-hint">Click the cover for a peek inside</p>
     </div>
     <div>
-      <div class="secure-checkout">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-        <span>Secure checkout &middot; powered by Stripe</span>
-      </div>
       <span class="eyebrow" style="font-size: 1rem;">GET INSTANT ACCESS</span>
       <div class="offer-price-row">
         <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
-        <a class="btn btn-primary offer-buy-btn-top" href="https://buy.stripe.com/7sY4gA4yogKG47la2ndUY01">Buy Now</a>
+        <div class="offer-buy-col">
+          <div class="secure-checkout">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+            <span>Secure checkout &middot; powered by Stripe</span>
+          </div>
+          <a class="btn btn-primary offer-buy-btn-top" href="https://buy.stripe.com/7sY4gA4yogKG47la2ndUY01">Buy Now</a>
+        </div>
       </div>
       <ul class="offer-list">
         <li><svg class="check-icon" viewBox="0 0 48 48" fill="none" stroke="#6C8CEE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 25l6 6 13-15"/></svg>Every <a href="/blog/mild-vs-wbtb.html">induction technique</a>, not just the one in the free Quick Start</li>
