@@ -67,11 +67,12 @@
      of only appearing after the full feature list and fine print. */
   .offer-price-row {
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     flex-wrap: wrap;
     gap: 36px;
     margin: 18px 0 6px;
   }
+  .offer-price-col { display: flex; flex-direction: column; gap: 8px; }
   .offer-price-row .offer-price { margin: 0; white-space: nowrap; }
   .offer-buy-col { display: flex; flex-direction: column; gap: 8px; flex: 1 1 auto; }
   .offer-buy-col .secure-checkout { margin: 0; }
@@ -285,9 +286,11 @@
       <p class="bc-peek-hint">Click the cover for a peek inside</p>
     </div>
     <div>
-      <span class="eyebrow" style="font-size: 1rem;">GET INSTANT ACCESS</span>
       <div class="offer-price-row">
-        <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
+        <div class="offer-price-col">
+          <span class="eyebrow" style="font-size: 1rem;">GET INSTANT ACCESS</span>
+          <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
+        </div>
         <div class="offer-buy-col">
           <div class="secure-checkout">
             <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
