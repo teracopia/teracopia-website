@@ -179,6 +179,27 @@
   @media (max-width: 600px) {
     .review-grid { grid-template-columns: 1fr; }
   }
+  .secure-checkout {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin: 14px 0 0;
+  }
+  .secure-checkout svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+    filter: drop-shadow(0 0 4px rgba(108,140,238,0.75));
+  }
+  .secure-checkout span {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: var(--deep-blue);
+  }
+  @media (max-width: 900px) {
+    .secure-checkout { justify-content: center; }
+  }
   .review-more-wrap { text-align: center; margin-top: 28px; }
   .review-more-wrap .btn {
     background: var(--surface);
@@ -264,6 +285,10 @@
       <div class="offer-price-row">
         <div class="offer-price">$19.99 <span style="font-size: 1rem; font-family: 'Manrope', sans-serif; color: var(--ink-soft); font-weight: 400;">one-time</span></div>
         <a class="btn btn-primary offer-buy-btn-top" href="https://buy.stripe.com/7sY4gA4yogKG47la2ndUY01">Buy Now</a>
+      </div>
+      <div class="secure-checkout">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#6C8CEE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <span>Secure checkout &middot; powered by Stripe</span>
       </div>
       <ul class="offer-list">
         <li><svg class="check-icon" viewBox="0 0 48 48" fill="none" stroke="#6C8CEE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 25l6 6 13-15"/></svg>Every <a href="/blog/mild-vs-wbtb.html">induction technique</a>, not just the one in the free Quick Start</li>
