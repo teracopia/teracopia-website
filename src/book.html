@@ -137,6 +137,8 @@
   @media (max-width: 600px) {
     .review-grid { grid-template-columns: 1fr; }
   }
+  .review-more-wrap { text-align: center; margin-top: 28px; }
+  .review-card[hidden] { display: none; }
 
   .toc-modal {
     display: none; position: fixed; inset: 0; z-index: 200;
@@ -248,11 +250,14 @@
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Link D.</p>
     </div>
-    <div class="review-card">
+    <div class="review-card review-extra" hidden>
       <p class="review-quote clamped">"The steps it takes to begin lucid dreaming have become small parts of my everyday routine, and I now feel like I'm growing as an individual during hours of my life previously untapped."</p>
       <button type="button" class="review-toggle" aria-expanded="false">Read more</button>
       <p class="review-author">— Emily R.</p>
     </div>
+  </div>
+  <div class="review-more-wrap">
+    <button type="button" id="reviewsMoreBtn" class="btn btn-outline-dark">Show More Reviews</button>
   </div>
 </section>
 
@@ -307,6 +312,21 @@
           btn.setAttribute('aria-expanded', 'true');
         }
       });
+    });
+  })();
+
+  (function () {
+    var moreBtn = document.getElementById('reviewsMoreBtn');
+    if (!moreBtn) return;
+    var extras = document.querySelectorAll('.review-extra');
+    if (!extras.length) { moreBtn.style.display = 'none'; return; }
+    moreBtn.addEventListener('click', function () {
+      var expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+      extras.forEach(function (card) {
+        card.hidden = expanded;
+      });
+      moreBtn.textContent = expanded ? 'Show More Reviews' : 'Show Fewer Reviews';
+      moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
     });
   })();
 </script>
