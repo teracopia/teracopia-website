@@ -210,6 +210,7 @@
     border: 2px solid var(--deep-blue);
     box-shadow: 0 0 24px rgba(108,140,238,0.3);
   }
+  .review-more-wrap .btn .accent-word { color: var(--deep-blue); }
   .review-more-wrap .btn:hover {
     box-shadow: 0 0 32px rgba(108,140,238,0.45);
   }
@@ -408,7 +409,7 @@
     </div>
   </div>
   <div class="review-more-wrap">
-    <button type="button" id="reviewsMoreBtn" class="btn btn-outline-dark">Show More Reviews</button>
+    <button type="button" id="reviewsMoreBtn" class="btn btn-outline-dark"><span>Show <span class="accent-word">More</span> Reviews</span></button>
   </div>
 </section>
 
@@ -476,7 +477,9 @@
       extras.forEach(function (card) {
         card.hidden = expanded;
       });
-      moreBtn.textContent = expanded ? 'Show More Reviews' : 'Show Fewer Reviews';
+      moreBtn.innerHTML = expanded
+        ? '<span>Show <span class="accent-word">More</span> Reviews</span>'
+        : '<span>Show <span class="accent-word">Fewer</span> Reviews</span>';
       moreBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
     });
   })();
