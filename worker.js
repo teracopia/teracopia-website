@@ -9,6 +9,8 @@
  *   /download/ebook  - verifies a Stripe Checkout Session actually paid
  *                       for the book (or for coaching, which includes the
  *                       book free), then streams the real PDF back.
+ *   /download/free-book - streams the same PDF with no payment check. The
+ *                       book is free; linked after signup and in email.
  *   /secure/*         - where the real, un-served-by-default ebook PDF
  *                       lives. Never linked publicly; only ever read
  *                       internally via env.ASSETS.fetch() from this
@@ -79,6 +81,10 @@ export default {
 
     if (url.pathname === "/download/ebook") {
       return handleEbookDownload(request, env);
+    }
+
+    if (url.pathname === "/download/free-book") {
+      return serveEbook(request, env);
     }
 
     if (url.pathname === "/webhook/stripe" && request.method === "POST") {
@@ -165,6 +171,13 @@ async function handleEbookDownload(request, env) {
     return new Response("This purchase doesn't include the ebook.", { status: 402 });
   }
 
+  return serveEbook(request, env);
+}
+
+// Streams the book PDF. Also serves /download/free-book directly: the book
+// is free as of Dec 31, 2026, and that link is shown after signup and used
+// in the welcome email. /download/ebook stays for past Stripe buyers.
+async function serveEbook(request, env) {
   const fileUrl = new URL(EBOOK_FILE_PATH, request.url);
   const fileRes = await env.ASSETS.fetch(new Request(fileUrl, { headers: request.headers }));
   if (!fileRes.ok) {
