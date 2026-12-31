@@ -358,7 +358,7 @@ nav.site-nav {
 .offer { padding-top: 16px; padding-bottom: 40px; }
 .offer-card {
   display: grid; grid-template-columns: 280px 1fr; gap: 56px; align-items: center;
-  background: var(--bg-panel); padding: 56px; border: 2px solid var(--deep-blue);
+  background: var(--surface); padding: 56px; border: 2px solid var(--deep-blue);
   border-radius: 8px; box-shadow: 0 0 40px rgba(108,140,238,0.35);
 }
 .offer-price { font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--deep-blue); margin: 18px 0 6px; }
@@ -533,11 +533,11 @@ footer .foot-social svg { width: 16px; height: 16px; }
   font-family: 'Manrope', sans-serif; font-weight: 400; font-size: 1.2rem; color: var(--ink-soft);
 }
 .article-cta {
-  max-width: 700px; margin: 56px auto 0; padding: 40px; background: var(--bg-panel); border: 1px solid var(--line);
-  text-align: center;
+  max-width: 700px; margin: 56px auto 0; padding: 40px; background: var(--surface); border: 2px solid var(--deep-blue);
+  border-radius: 8px; box-shadow: 0 0 40px rgba(108,140,238,0.35); text-align: center;
 }
 .article-cta h3 { font-size: 1.3rem; margin-bottom: 12px; }
-.article-cta p { color: var(--ink-soft); margin: 0 0 22px; }
+.article-cta p { color: var(--ink-soft); margin: 0 0 22px; text-wrap: balance; }
 
 @media (max-width: 480px) {
   .article-cta { padding: 28px 20px; }
