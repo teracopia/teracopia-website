@@ -266,7 +266,7 @@ async function handleSignup(request, env) {
   if (!env.MAILERLITE_API_KEY) {
     return jsonResponse(500, {
       success: false,
-      message: "Signups are temporarily unavailable. Please email hello@teracopia.com and we'll get you the guide directly.",
+      message: "Signups are temporarily unavailable. Please email hello@teracopia.com and we'll get you the book directly.",
     });
   }
 
