@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://teracopia.com/assets/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Manrope:wght@400;500;600;700&family=Jost:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Jost:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 <style>
   .pillars-head h2 .hl { color: var(--deep-blue); text-shadow: 0 0 18px rgba(108,140,238,0.4); }
@@ -42,7 +42,7 @@
     display: grid;
     grid-template-columns: 1.3fr 1fr;
     gap: 48px;
-    align-items: start;
+    align-items: stretch;
     text-align: left;
   }
   .coaching-combined-grid .pricing-col { text-align: left; }
@@ -54,7 +54,7 @@
   }
   .coaching-fine { margin-top: 22px; font-size: 0.9rem; color: var(--ink-soft); }
 
-  .pricing-col { border-left: 1px solid var(--line); padding-left: 48px; }
+  .pricing-col { border-left: 1px solid var(--line); padding-left: 48px; display: flex; flex-direction: column; justify-content: center; }
   .pricing-col p { color: var(--ink); font-size: 1.05rem; margin: 18px 0 26px; }
   .pricing-col p strong { color: var(--deep-blue); }
   .pricing-col .btn { width: 100%; text-align: center; }
@@ -74,7 +74,7 @@
 <section class="page-hero coaching-hero">
   <div class="wrap content">
     <span class="eyebrow">WORK WITH ME 1:1</span>
-    <h1 style="margin-top: 18px;">Let's build a practice<br><span class="hl">that works for you</span>.</h1>
+    <h1 style="margin-top: 18px;">Let's build a practice<br class="desk-break"> <span class="hl">that works for you</span>.</h1>
     <div class="hero-cta-row">
       <a class="btn btn-primary" href="https://cal.com/teracopia/15min" target="_blank" rel="noopener">Secure Your Free Intro&nbsp;Call</a>
     </div>
