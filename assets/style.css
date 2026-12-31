@@ -588,3 +588,11 @@ footer .foot-social svg { width: 16px; height: 16px; }
 @media (max-width: 640px) {
   .related-grid { grid-template-columns: 1fr; }
 }
+
+/* POLISH: no stranded single words, aligned columns */
+h1, h2, h3, .eyebrow-alt, .foot-address { text-wrap: balance; }
+p, li { text-wrap: pretty; }
+.article-hero.wrap { max-width: calc(700px + 64px); }
+@media (max-width: 640px) {
+  br.desk-break { display: none; }
+}
