@@ -444,8 +444,8 @@ footer .foot-social a:hover { border-color: var(--deep-blue); filter: brightness
 footer .foot-social svg { width: 16px; height: 16px; }
 
 @media (max-width: 860px) {
-  .offer-card { grid-template-columns: 1fr; }
-  .offer-card .book-cover-wrap { max-width: 260px; margin: 0 auto; transform: translateX(6px); }
+  .offer-card { grid-template-columns: minmax(0, 1fr); }
+  .offer-card .book-cover-wrap { max-width: 210px; margin: 0 auto; transform: translateX(6px); }
   .testi-grid { grid-template-columns: 1fr; }
 }
 
