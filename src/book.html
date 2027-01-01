@@ -164,6 +164,16 @@
   }
   .review-toggle:hover { text-decoration: underline; }
 
+  @media (max-width: 860px) {
+    .offer-card { gap: 32px; }
+    .offer-card > div > .eyebrow, .offer-price-line { display: block; text-align: center; }
+    .offer-price-line { font-size: clamp(1.3rem, 6vw, 1.9rem); margin-top: 10px; }
+    .offer-list { width: fit-content; max-width: 100%; margin-left: auto; margin-right: auto; }
+    .offer-card .capture { max-width: 480px; margin-left: auto; margin-right: auto; }
+  }
+  @media (hover: none) {
+    .offer-card .book-cover-wrap:hover { transform: translateX(6px); }
+  }
   @media (max-width: 600px) {
     .review-grid { grid-template-columns: 1fr; }
   }
