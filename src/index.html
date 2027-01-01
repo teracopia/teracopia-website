@@ -45,7 +45,6 @@
   #signup-form { scroll-margin-top: 22vh; }
 
   .hero h1 .hl { color: var(--deep-blue); text-shadow: 0 0 18px rgba(108,140,238,0.4); }
-  .sub-phone { display: none; }
 
   .hero {
     position: relative;
@@ -133,9 +132,7 @@
     .hero-video-wrap { max-width: 100%; margin-bottom: 10px; border-radius: 12px; }
     .hero h1 { font-size: clamp(2rem, 8vw, 2.6rem); }
     .hero h1 .hl { white-space: normal; }
-    .hero-sub { margin-top: 6px; font-size: 1rem; padding-left: 24px; padding-right: 24px; }
-    .sub-desk { display: none; }
-    .sub-phone { display: inline; }
+    .hero-sub { margin-top: 6px; font-size: min(1.05rem, 4.9vw); padding-left: 0; padding-right: 0; white-space: nowrap; }
     .hero .capture input[type="email"], .hero .capture input[type="text"] { padding-top: 11px; padding-bottom: 11px; }
   }
 
@@ -257,7 +254,7 @@
     </script>
 
     <h1>Wake Up Inside Your <span class="hl">Dreams</span>.</h1>
-    <p class="hero-sub"><span class="sub-desk">Get my full lucid dreaming book free, with proven methods you can start using tonight.</span><span class="sub-phone">Get my lucid dreaming book, free.</span></p>
+    <p class="hero-sub">Get my lucid dreaming book free.</p>
 
     <form id="signup-form" action="/signup" class="capture" method="post">
       <ul class="capture-errors" data-element="errors" data-group="alert"></ul>
